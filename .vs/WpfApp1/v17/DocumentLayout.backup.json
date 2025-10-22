@@ -7,7 +7,11 @@
       "RelativeMoniker": "D:0:0:{7420BD09-22E3-4A1D-9914-F00317C49432}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7420BD09-22E3-4A1D-9914-F00317C49432}|WpfApp1\\WpfApp1.csproj|c:\\users\\op\\desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\wpfapp1\\wpfapp1\\themes\\dark.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{7420BD09-22E3-4A1D-9914-F00317C49432}|WpfApp1\\WpfApp1.csproj|c:\\users\\op\\desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\wpfapp1\\wpfapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7420BD09-22E3-4A1D-9914-F00317C49432}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7420BD09-22E3-4A1D-9914-F00317C49432}|WpfApp1\\WpfApp1.csproj|C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\wpfapp1\\themes\\dark.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{7420BD09-22E3-4A1D-9914-F00317C49432}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\themes\\dark.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
@@ -41,10 +45,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{7420BD09-22E3-4A1D-9914-F00317C49432}|WpfApp1\\WpfApp1.csproj|C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\wpfapp1\\pages\\tables\\addcategorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{7420BD09-22E3-4A1D-9914-F00317C49432}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\pages\\tables\\addcategorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7420BD09-22E3-4A1D-9914-F00317C49432}|WpfApp1\\WpfApp1.csproj|C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\wpfapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7420BD09-22E3-4A1D-9914-F00317C49432}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7420BD09-22E3-4A1D-9914-F00317C49432}|WpfApp1\\WpfApp1.csproj|C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\wpfapp1\\pages\\changepasspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -158,35 +158,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\WpfApp1\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "WpfApp1\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\WpfApp1\\MainWindow.xaml.cs",
-              "RelativeToolTip": "WpfApp1\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAQwA0AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T08:10:18.621Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "AuthPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\WpfApp1\\Pages\\AuthPage.xaml.cs",
-              "RelativeDocumentMoniker": "WpfApp1\\Pages\\AuthPage.xaml.cs",
-              "ToolTip": "C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\WpfApp1\\Pages\\AuthPage.xaml.cs",
-              "RelativeToolTip": "WpfApp1\\Pages\\AuthPage.xaml.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAjwBAAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T08:56:17.647Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "App.xaml",
               "DocumentMoniker": "C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\WpfApp1\\App.xaml",
               "RelativeDocumentMoniker": "WpfApp1\\App.xaml",
@@ -197,7 +173,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "AuthPage.xaml",
               "DocumentMoniker": "C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\WpfApp1\\Pages\\AuthPage.xaml",
               "RelativeDocumentMoniker": "WpfApp1\\Pages\\AuthPage.xaml",
@@ -208,7 +184,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Light.xaml",
               "DocumentMoniker": "C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\WpfApp1\\Themes\\Light.xaml",
               "RelativeDocumentMoniker": "WpfApp1\\Themes\\Light.xaml",
@@ -219,19 +195,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Dark.xaml",
               "DocumentMoniker": "C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\WpfApp1\\Themes\\Dark.xaml",
               "RelativeDocumentMoniker": "WpfApp1\\Themes\\Dark.xaml",
               "ToolTip": "C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\WpfApp1\\Themes\\Dark.xaml",
               "RelativeToolTip": "WpfApp1\\Themes\\Dark.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-20T10:54:12.711Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-20T10:54:12.711Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "ThemeManager.cs",
               "DocumentMoniker": "C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\WpfApp1\\ThemeManager.cs",
               "RelativeDocumentMoniker": "WpfApp1\\ThemeManager.cs",
@@ -243,7 +218,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "AddCategoryPage.xaml",
               "DocumentMoniker": "C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\WpfApp1\\Pages\\Tables\\AddCategoryPage.xaml",
               "RelativeDocumentMoniker": "WpfApp1\\Pages\\Tables\\AddCategoryPage.xaml",
@@ -254,7 +229,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\WpfApp1\\MainWindow.xaml",
               "RelativeDocumentMoniker": "WpfApp1\\MainWindow.xaml",
@@ -271,14 +246,39 @@
               "RelativeDocumentMoniker": "WpfApp1\\App.config",
               "ToolTip": "C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\WpfApp1\\App.config",
               "RelativeToolTip": "WpfApp1\\App.config",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABIAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
               "WhenOpened": "2025-10-20T08:36:17.472Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\WpfApp1\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\WpfApp1\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp1\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T08:10:18.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\WpfApp1\\Pages\\AuthPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Pages\\AuthPage.xaml.cs",
+              "ToolTip": "C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\WpfApp1\\Pages\\AuthPage.xaml.cs",
+              "RelativeToolTip": "WpfApp1\\Pages\\AuthPage.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAjwBAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T08:56:17.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "ImagePathToBitmapConverter.cs",
               "DocumentMoniker": "C:\\Users\\OP\\Desktop\\\u043A\u043E\u043B\u043B\u0435\u0434\u0436\\WpfApp1\\WpfApp1\\Converters\\ImagePathToBitmapConverter.cs",
               "RelativeDocumentMoniker": "WpfApp1\\Converters\\ImagePathToBitmapConverter.cs",

@@ -27,7 +27,6 @@ namespace WpfApp1
     
         public virtual DbSet<Category> Category { get; set; }
         public virtual DbSet<Payment> Payment { get; set; }
-        public virtual DbSet<sysdiagrams> sysdiagrams { get; set; }
         public virtual DbSet<User> User { get; set; }
     }
 }

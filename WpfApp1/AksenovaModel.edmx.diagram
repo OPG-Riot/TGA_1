@@ -4,13 +4,12 @@
   <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
     <!-- Diagram content (shape and connector positions) -->
     <edmx:Diagrams>
-      <Diagram DiagramId="5ef99d4c10cb45c39f721808b52ba510" Name="Diagram1" >
-        <EntityTypeShape EntityType="Aksenova_DB_StudentModel.Category" Width="1.5" PointX="0.75" PointY="1.5" />
-        <EntityTypeShape EntityType="Aksenova_DB_StudentModel.Payment" Width="1.5" PointX="3" PointY="1" />
-        <EntityTypeShape EntityType="Aksenova_DB_StudentModel.sysdiagrams" Width="1.5" PointX="2.75" PointY="4.75" />
-        <EntityTypeShape EntityType="Aksenova_DB_StudentModel.User" Width="1.5" PointX="0.75" PointY="5.125" />
-        <AssociationConnector Association="Aksenova_DB_StudentModel.FK_Payment_Category" />
-        <AssociationConnector Association="Aksenova_DB_StudentModel.FK_Payment_User" />
+      <Diagram DiagramId="5358e432b7bb476b8990be348c24a0d6" Name="Diagram1">
+        <EntityTypeShape EntityType="Aksenova_DB_StudentModel.Category" Width="1.5" PointX="0.75" PointY="1.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aksenova_DB_StudentModel.Payment" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="Aksenova_DB_StudentModel.User" Width="1.5" PointX="0.75" PointY="5.125" IsExpanded="true" />
+        <AssociationConnector Association="Aksenova_DB_StudentModel.FK_Payment_Category" ManuallyRouted="false" />
+        <AssociationConnector Association="Aksenova_DB_StudentModel.FK_Payment_User" ManuallyRouted="false" />
       </Diagram>
     </edmx:Diagrams>
   </edmx:Designer>

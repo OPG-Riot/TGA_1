@@ -70,6 +70,21 @@
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
     </ApplicationDefinition>
+    <Compile Include="AksenovaModel.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>AksenovaModel.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="AksenovaModel.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>AksenovaModel.tt</DependentUpon>
+    </Compile>
+    <Compile Include="AksenovaModel.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>AksenovaModel.edmx</DependentUpon>
+    </Compile>
     <Compile Include="Category.cs">
       <DependentUpon>AksenovaModel.tt</DependentUpon>
     </Compile>
@@ -114,9 +129,6 @@
     <Compile Include="Payment.cs">
       <DependentUpon>AksenovaModel.tt</DependentUpon>
     </Compile>
-    <Compile Include="sysdiagrams.cs">
-      <DependentUpon>AksenovaModel.tt</DependentUpon>
-    </Compile>
     <Compile Include="ThemeManager.cs" />
     <Compile Include="User.cs">
       <DependentUpon>AksenovaModel.tt</DependentUpon>
@@ -125,21 +137,6 @@
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
     </Page>
-    <Compile Include="AksenovaModel.Context.cs">
-      <AutoGen>True</AutoGen>
-      <DesignTime>True</DesignTime>
-      <DependentUpon>AksenovaModel.Context.tt</DependentUpon>
-    </Compile>
-    <Compile Include="AksenovaModel.cs">
-      <AutoGen>True</AutoGen>
-      <DesignTime>True</DesignTime>
-      <DependentUpon>AksenovaModel.tt</DependentUpon>
-    </Compile>
-    <Compile Include="AksenovaModel.Designer.cs">
-      <AutoGen>True</AutoGen>
-      <DesignTime>True</DesignTime>
-      <DependentUpon>AksenovaModel.edmx</DependentUpon>
-    </Compile>
     <Compile Include="App.xaml.cs">
       <DependentUpon>App.xaml</DependentUpon>
       <SubType>Code</SubType>
@@ -240,18 +237,6 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <Content Include="AksenovaModel.Context.tt">
-      <Generator>TextTemplatingFileGenerator</Generator>
-      <LastGenOutput>AksenovaModel.Context.cs</LastGenOutput>
-      <DependentUpon>AksenovaModel.edmx</DependentUpon>
-    </Content>
-    <Content Include="AksenovaModel.tt">
-      <Generator>TextTemplatingFileGenerator</Generator>
-      <DependentUpon>AksenovaModel.edmx</DependentUpon>
-      <LastGenOutput>AksenovaModel.cs</LastGenOutput>
-    </Content>
-  </ItemGroup>
-  <ItemGroup>
     <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
   </ItemGroup>
   <ItemGroup>
@@ -291,6 +276,18 @@
       <Isolated>False</Isolated>
       <EmbedInteropTypes>True</EmbedInteropTypes>
     </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="AksenovaModel.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <LastGenOutput>AksenovaModel.Context.cs</LastGenOutput>
+      <DependentUpon>AksenovaModel.edmx</DependentUpon>
+    </Content>
+    <Content Include="AksenovaModel.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>AksenovaModel.edmx</DependentUpon>
+      <LastGenOutput>AksenovaModel.cs</LastGenOutput>
+    </Content>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
