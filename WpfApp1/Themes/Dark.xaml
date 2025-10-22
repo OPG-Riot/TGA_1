@@ -2,13 +2,13 @@
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
 
     <!-- Палитра -->
-    <Color x:Key="PrimaryColor">#8EA2FF</Color>
-    <Color x:Key="PrimaryDark">#6E86FF</Color>
-    <Color x:Key="BgColor">#FF1E1F24</Color>
-    <Color x:Key="SurfaceColor">#FF2A2C33</Color>
-    <Color x:Key="BorderColor">#33FFFFFF</Color>
-    <Color x:Key="TextColor">#FFF2F2F2</Color>
-    <Color x:Key="TextMuted">#CCFFFFFF</Color>
+    <Color x:Key="PrimaryColor">#5F8EFF</Color>
+    <Color x:Key="PrimaryDark">#3D6FCC</Color>
+    <Color x:Key="BgColor">#FF1B1C22</Color>
+    <Color x:Key="SurfaceColor">#FF2F313C</Color>
+    <Color x:Key="BorderColor">#88FFFFFF</Color>
+    <Color x:Key="TextColor">#FFF0F0F0</Color>
+    <Color x:Key="TextMuted">#AAFFFFFF</Color>
 
     <SolidColorBrush x:Key="PrimaryBrush" Color="{StaticResource PrimaryColor}"/>
     <SolidColorBrush x:Key="PrimaryDarkBrush" Color="{StaticResource PrimaryDark}"/>
@@ -56,10 +56,11 @@
                     </Border>
                     <ControlTemplate.Triggers>
                         <Trigger Property="IsMouseOver" Value="True">
+                            <Setter Property="Background" Value="#FF40454F"/>
                             <Setter Property="BorderBrush" Value="{StaticResource PrimaryBrush}"/>
                         </Trigger>
                         <Trigger Property="IsPressed" Value="True">
-                            <Setter Property="Background" Value="#33223366"/>
+                            <Setter Property="Background" Value="{StaticResource PrimaryDarkBrush}"/>
                             <Setter Property="BorderBrush" Value="{StaticResource PrimaryDarkBrush}"/>
                         </Trigger>
                         <Trigger Property="IsEnabled" Value="False">
@@ -94,11 +95,12 @@
     <!-- DataGrid -->
     <Style TargetType="DataGrid">
         <Setter Property="Background" Value="{StaticResource SurfaceBrush}"/>
-        <Setter Property="RowBackground" Value="#FF2F313A"/>
-        <Setter Property="AlternatingRowBackground" Value="#FF303342"/>
+        <Setter Property="RowBackground" Value="#FF2F313C"/>
+        <Setter Property="AlternatingRowBackground" Value="#FF383B46"/>
         <Setter Property="BorderBrush" Value="{StaticResource BorderBrush}"/>
         <Setter Property="GridLinesVisibility" Value="Horizontal"/>
-        <Setter Property="HorizontalGridLinesBrush" Value="#44FFFFFF"/>
-        <Setter Property="VerticalGridLinesBrush" Value="#22FFFFFF"/>
+        <Setter Property="HorizontalGridLinesBrush" Value="#66FFFFFF"/>
+        <Setter Property="VerticalGridLinesBrush" Value="#44FFFFFF"/>
     </Style>
+
 </ResourceDictionary>
