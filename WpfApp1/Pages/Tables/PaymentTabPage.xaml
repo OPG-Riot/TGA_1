@@ -3,6 +3,7 @@
       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
       Title="Платежи"
       SnapsToDevicePixels="True" UseLayoutRounding="True">
+
     <Grid Margin="24">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
@@ -12,18 +13,36 @@
             <RowDefinition Height="Auto"/>
         </Grid.RowDefinitions>
 
-        <StackPanel Orientation="Horizontal" Grid.Row="0">
-            <TextBlock Text="Платежи" FontSize="20" FontWeight="SemiBold" VerticalAlignment="Center"/>
-            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="16,0,0,0">
-                <Button Content="Выгрузить в Word" Height="30" Margin="16,0,0,0"
+        <!-- Заголовок + кнопка Назад -->
+        <DockPanel Grid.Row="0">
+            <Button x:Name="BtnBack"
+                    Content="← Назад"
+                    Width="100" Height="30"
+                    Margin="0,0,16,0"
+                    Click="BtnBack_Click"/>
+            <TextBlock Text="Платежи"
+                       FontSize="20"
+                       FontWeight="SemiBold"
+                       VerticalAlignment="Center"/>
+
+            <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Right"
+                        DockPanel.Dock="Right">
+                <Button Content="Выгрузить в Word"
+                        Height="30"
+                        Margin="16,0,0,0"
                         Click="BtnExportWord_Click"/>
-                <Button Content="Выгрузить в Excel" Height="30" Margin="8,0,0,0"
+                <Button Content="Выгрузить в Excel"
+                        Height="30"
+                        Margin="8,0,0,0"
                         Click="BtnExportExcel_Click"/>
             </StackPanel>
-        </StackPanel>
+        </DockPanel>
 
+        <!-- Таблица -->
         <DataGrid x:Name="dg" Grid.Row="2" AutoGenerateColumns="False"
-                  IsReadOnly="True" CanUserAddRows="False" SelectionMode="Single"
+                  IsReadOnly="True" CanUserAddRows="False"
+                  SelectionMode="Single"
                   HeadersVisibility="Column" RowHeaderWidth="0">
             <DataGrid.Columns>
                 <DataGridTextColumn Header="ID" Binding="{Binding ID}" Width="70"/>
@@ -37,12 +56,14 @@
             </DataGrid.Columns>
         </DataGrid>
 
+        <!-- Кнопки управления -->
         <StackPanel Grid.Row="4" Orientation="Horizontal" HorizontalAlignment="Right">
             <Button Content="Добавить" Width="120" Height="32" Margin="0,0,8,0"
                     Click="BtnAdd_Click"/>
             <Button Content="Редактировать" Width="140" Height="32" Margin="0,0,8,0"
                     Click="BtnEdit_Click"/>
-            <Button Content="Удалить" Width="120" Height="32" Click="BtnDelete_Click"/>
+            <Button Content="Удалить" Width="120" Height="32"
+                    Click="BtnDelete_Click"/>
         </StackPanel>
     </Grid>
 </Page>

@@ -185,6 +185,13 @@ namespace WpfApp1.Pages.Tables
             }
         }
 
+        private void BtnBack_Click(object sender, RoutedEventArgs e)
+        {
+            if (NavigationService?.CanGoBack == true)
+                NavigationService.GoBack();
+        }
+
+
         /// <summary>
         /// Требуются ссылки (References → Add Reference → COM):
         ///  - Microsoft Excel 16.0 Object Library

@@ -46,6 +46,13 @@ namespace WpfApp1.Pages
             BuildChart();
         }
 
+
+        private void BtnBack_Click(object sender, RoutedEventArgs e)
+        {
+            if (NavigationService?.CanGoBack == true)
+                NavigationService.GoBack();
+        }
+
         private void BtnRefresh_Click(object sender, RoutedEventArgs e) => BuildChart();
 
         private void BuildChart()

@@ -2,64 +2,141 @@
       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
       Title="Авторизация"
-      SnapsToDevicePixels="True" UseLayoutRounding="True">
-    <Grid>
-        <Border MaxWidth="520" Padding="24" HorizontalAlignment="Center" VerticalAlignment="Center">
+      SnapsToDevicePixels="True"
+      UseLayoutRounding="True">
+
+    <Grid Background="#F4F4F4">
+        <Border MaxWidth="520"
+                Padding="32"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Background="White"
+                CornerRadius="12"
+                BorderBrush="#DDD"
+                BorderThickness="1"
+                >
             <Grid>
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="140"/>
-                    <!-- метки -->
                     <ColumnDefinition Width="*"/>
-                    <!-- поля -->
                 </Grid.ColumnDefinitions>
+
                 <Grid.RowDefinitions>
                     <RowDefinition Height="Auto"/>
+                    <!-- Заголовок -->
                     <RowDefinition Height="Auto"/>
+                    <!-- Логин -->
                     <RowDefinition Height="8"/>
                     <RowDefinition Height="Auto"/>
+                    <!-- Пароль -->
                     <RowDefinition Height="16"/>
-                    <!-- капча -->
                     <RowDefinition Height="Auto"/>
-                    <RowDefinition Height="8"/>
-                    <!-- кнопки -->
+                    <!-- Капча -->
+                    <RowDefinition Height="16"/>
                     <RowDefinition Height="Auto"/>
+                    <!-- Кнопки -->
                 </Grid.RowDefinitions>
 
-                <TextBlock Grid.ColumnSpan="2" Text="Вход в систему"
-                           FontSize="20" FontWeight="SemiBold" Margin="0,0,0,16"
+                <!-- Заголовок -->
+                <TextBlock Grid.ColumnSpan="2"
+                           Text="Вход в систему"
+                           FontSize="22"
+                           FontWeight="SemiBold"
+                           Margin="0,0,0,24"
                            HorizontalAlignment="Center"/>
 
-                <TextBlock Grid.Row="1" Text="Логин" VerticalAlignment="Center" Margin="0,0,12,0"/>
-                <TextBox   Grid.Row="1" Grid.Column="1" x:Name="TextBoxLogin" Height="30"
-                           ToolTip="Введите логин"/>
+                <!-- Логин -->
+                <TextBlock Grid.Row="1"
+                           Text="Логин"
+                           VerticalAlignment="Center"
+                           Margin="0,0,12,0"/>
+                <TextBox Grid.Row="1"
+                         Grid.Column="1"
+                         x:Name="TextBoxLogin"
+                         Height="32"
+                         Padding="6,0"
+                         ToolTip="Введите логин"/>
 
-                <TextBlock Grid.Row="3" Text="Пароль" VerticalAlignment="Center" Margin="0,0,12,0"/>
-                <PasswordBox Grid.Row="3" Grid.Column="1" x:Name="PasswordBox" Height="30"
+                <!-- Пароль -->
+                <TextBlock Grid.Row="3"
+                           Text="Пароль"
+                           VerticalAlignment="Center"
+                           Margin="0,0,12,0"/>
+                <PasswordBox Grid.Row="3"
+                             Grid.Column="1"
+                             x:Name="PasswordBox"
+                             Height="32"
+                             Padding="6,0"
                              ToolTip="Введите пароль"/>
 
-                <!-- КАПЧА (пока скрыта) -->
-                <StackPanel x:Name="CaptchaPanel" Grid.Row="5" Grid.ColumnSpan="2" Orientation="Horizontal"
-                            Visibility="Collapsed" VerticalAlignment="Center">
-                    <Border Padding="12" BorderBrush="#DDD" BorderThickness="1" CornerRadius="6">
-                        <TextBlock x:Name="CaptchaLabel" FontFamily="Consolas" FontSize="18" FontWeight="Bold"
+                <!-- Капча -->
+                <StackPanel x:Name="CaptchaPanel"
+                            Grid.Row="5"
+                            Grid.ColumnSpan="2"
+                            Orientation="Horizontal"
+                            Visibility="Collapsed"
+                            VerticalAlignment="Center">
+                    <Border Padding="12"
+                            BorderBrush="#DDD"
+                            BorderThickness="1"
+                            CornerRadius="6">
+                        <TextBlock x:Name="CaptchaLabel"
+                                   FontFamily="Consolas"
+                                   FontSize="18"
+                                   FontWeight="Bold"
                                    VerticalAlignment="Center"/>
                     </Border>
-                    <TextBox x:Name="CaptchaInput" Width="140" Height="30" Margin="12,0,0,0"
-                             VerticalContentAlignment="Center" />
-                    <Button Content="Обновить" Height="30" Margin="8,0,0,0"
+                    <TextBox x:Name="CaptchaInput"
+                             Width="140"
+                             Height="32"
+                             Margin="12,0,0,0"
+                             VerticalContentAlignment="Center"/>
+                    <Button Content="Обновить"
+                            Height="32"
+                            Margin="8,0,0,0"
                             Click="BtnRefreshCaptcha_Click"/>
                 </StackPanel>
 
                 <!-- Кнопки -->
-                <StackPanel Grid.Row="7" Grid.ColumnSpan="2" Orientation="Vertical"
-                            HorizontalAlignment="Center">
-                    <Button x:Name="ButtonEnter" Width="220" Height="34" Margin="0,0,0,8"
-                            Content="Вход" Click="ButtonEnter_OnClick"/>
-                    <Button x:Name="ButtonReg" Width="220" Height="34" Margin="0,0,0,8"
-                            Content="Регистрация" Click="ButtonReg_Click"/>
-                    <Button x:Name="ButtonChangePassword" Width="220" Height="34"
-                            Content="Смена пароля" Click="ButtonChangePassword_Click"/>
+                <StackPanel Grid.Row="7"
+                            Grid.ColumnSpan="2"
+                            Orientation="Horizontal"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            Margin="0,20,0,0">
+                    <Button x:Name="ButtonEnter"
+                            Width="140"
+                            Height="36"
+                            Margin="8,0"
+                            Content="Вход"
+                            Click="ButtonEnter_OnClick"/>
+
+                    <Button x:Name="ButtonReg"
+                            Width="140"
+                            Height="36"
+                            Margin="8,0"
+                            Content="Регистрация"
+                            Click="ButtonReg_Click"/>
+
+                    <Button x:Name="ButtonChangePassword"
+                            Width="140"
+                            Height="36"
+                            Margin="8,0"
+                            Content="Смена пароля"
+                            Click="ButtonChangePassword_Click"/>
                 </StackPanel>
+
+                <!-- Время -->
+                <TextBlock x:Name="txtDateTime"
+                           Grid.Row="7"
+                           Grid.Column="1"
+                           HorizontalAlignment="Right"
+                           VerticalAlignment="Bottom"
+                           Margin="0,0,-29,-28"
+                           FontSize="14"
+                           Foreground="Gray"
+                           Width="143"
+                           Text=""/>
             </Grid>
         </Border>
     </Grid>

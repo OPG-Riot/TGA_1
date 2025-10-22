@@ -4,6 +4,7 @@
       xmlns:wfi="clr-namespace:System.Windows.Forms.Integration;assembly=WindowsFormsIntegration"
       Title="Диаграммы"
       SnapsToDevicePixels="True" UseLayoutRounding="True">
+
     <Grid Margin="16">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
@@ -11,27 +12,40 @@
             <RowDefinition/>
         </Grid.RowDefinitions>
 
-        <StackPanel Orientation="Horizontal" Grid.Row="0">
-            <TextBlock Text="Пользователь:" VerticalAlignment="Center" Margin="0,0,8,0"/>
-            <ComboBox x:Name="cbUser" Width="240" Height="30" DisplayMemberPath="FIO" SelectedValuePath="ID"
-                      SelectionChanged="FilterChanged"/>
+        <!-- Верхняя панель -->
+        <DockPanel Grid.Row="0" LastChildFill="False">
+            <!-- Кнопка Назад -->
+            <Button x:Name="BtnBack"
+                    Content="← Назад"
+                    Width="100"
+                    Height="30"
+                    Margin="0,0,16,0"
+                    Click="BtnBack_Click"/>
 
-            <TextBlock Text="  С:" VerticalAlignment="Center" Margin="16,0,8,0"/>
-            <DatePicker x:Name="dpFrom" Width="150" SelectedDateChanged="FilterChanged"/>
+            <!-- Фильтры -->
+            <StackPanel Orientation="Horizontal" DockPanel.Dock="Right">
+                <TextBlock Text="Пользователь:" VerticalAlignment="Center" Margin="0,0,8,0"/>
+                <ComboBox x:Name="cbUser" Width="240" Height="30"
+                          DisplayMemberPath="FIO" SelectedValuePath="ID"
+                          SelectionChanged="FilterChanged"/>
 
-            <TextBlock Text="  По:" VerticalAlignment="Center" Margin="16,0,8,0"/>
-            <DatePicker x:Name="dpTo" Width="150" SelectedDateChanged="FilterChanged"/>
+                <TextBlock Text="  С:" VerticalAlignment="Center" Margin="16,0,8,0"/>
+                <DatePicker x:Name="dpFrom" Width="150" SelectedDateChanged="FilterChanged"/>
 
-            <TextBlock Text="  Тип:" VerticalAlignment="Center" Margin="16,0,8,0"/>
-            <ComboBox x:Name="cbType" Width="150" SelectionChanged="FilterChanged">
-                <ComboBoxItem Content="Круговая"/>
-                <ComboBoxItem Content="Столбчатая"/>
-            </ComboBox>
+                <TextBlock Text="  По:" VerticalAlignment="Center" Margin="16,0,8,0"/>
+                <DatePicker x:Name="dpTo" Width="150" SelectedDateChanged="FilterChanged"/>
 
-            <Button Content="Обновить" Height="30" Margin="16,0,0,0" Click="BtnRefresh_Click"/>
-        </StackPanel>
+                <TextBlock Text="  Тип:" VerticalAlignment="Center" Margin="16,0,8,0"/>
+                <ComboBox x:Name="cbType" Width="150" SelectionChanged="FilterChanged">
+                    <ComboBoxItem Content="Круговая"/>
+                    <ComboBoxItem Content="Столбчатая"/>
+                </ComboBox>
 
-        <!-- Важно: это имя используется в .cs -->
+                <Button Content="Обновить" Height="30" Margin="16,0,0,0" Click="BtnRefresh_Click"/>
+            </StackPanel>
+        </DockPanel>
+
+        <!-- Диаграмма -->
         <wfi:WindowsFormsHost Grid.Row="2" x:Name="chartHost"/>
     </Grid>
 </Page>

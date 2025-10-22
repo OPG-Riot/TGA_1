@@ -27,7 +27,11 @@ namespace WpfApp1.Pages.Tables
 
         private void Reload()
         {
-            dg.ItemsSource = Entities.GetContext().Category.AsNoTracking().OrderBy(c => c.Name).ToList();
+            dg.ItemsSource = Entities.GetContext()
+                .Category
+                .AsNoTracking()
+                .OrderBy(c => c.Name)
+                .ToList();
         }
 
         private void BtnAdd_Click(object sender, RoutedEventArgs e)
@@ -43,6 +47,7 @@ namespace WpfApp1.Pages.Tables
                 MessageBox.Show("Выберите категорию.");
                 return;
             }
+
             NavigationService?.Navigate(new AddCategoryPage(selected.ID));
         }
 
@@ -70,8 +75,7 @@ namespace WpfApp1.Pages.Tables
                 }
 
                 // Проверка на связанные платежи
-                bool hasPayments = ctx.Payment.Any(p => p.CategoryID == tracked.ID);
-                if (hasPayments)
+                if (ctx.Payment.Any(p => p.CategoryID == tracked.ID))
                 {
                     MessageBox.Show("Нельзя удалить: есть связанные платежи.");
                     return;
@@ -86,6 +90,14 @@ namespace WpfApp1.Pages.Tables
             {
                 MessageBox.Show("Ошибка удаления: " + ex.Message);
             }
+        }
+
+        private void BtnBack_Click(object sender, RoutedEventArgs e)
+        {
+            if (NavigationService?.CanGoBack == true)
+                NavigationService.GoBack();
+            else
+                MessageBox.Show("Предыдущая страница недоступна.");
         }
     }
 }

@@ -4,6 +4,7 @@ using System.Security.Cryptography;
 using System.Text;
 using System.Windows;
 using System.Windows.Controls;
+using System.Windows.Threading;
 
 namespace WpfApp1.Pages
 {
@@ -15,9 +16,20 @@ namespace WpfApp1.Pages
         public AuthPage()
         {
             InitializeComponent();
+
+            // Таймер обновления даты и времени
+            var timer = new DispatcherTimer
+            {
+                Interval = TimeSpan.FromSeconds(1)
+            };
+            timer.Tick += (s, e) =>
+            {
+                txtDateTime.Text = DateTime.Now.ToString("dd.MM.yyyy HH:mm:ss");
+            };
+            timer.Start();
         }
 
-        // SHA1 в верхнем HEX (как в методичке)
+        // SHA1 в верхнем HEX
         public static string GetHash(string password)
         {
             using (var sha = SHA1.Create())
@@ -41,7 +53,6 @@ namespace WpfApp1.Pages
 
         private void GenerateCaptcha()
         {
-            // простая текстовая капча: 5 символов [A-Z0-9], исключаем похожие символы
             const string alphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
             var rnd = new Random();
             var sb = new StringBuilder(5);
@@ -49,7 +60,7 @@ namespace WpfApp1.Pages
                 sb.Append(alphabet[rnd.Next(alphabet.Length)]);
 
             _captchaCode = sb.ToString();
-            CaptchaLabel.Text = _captchaCode; // можно усложнить: пробелы, регистр и т.п.
+            CaptchaLabel.Text = _captchaCode;
         }
 
         private bool CheckCaptchaIfNeeded()
@@ -76,7 +87,7 @@ namespace WpfApp1.Pages
                 return;
             }
 
-            // если уже были неудачи — требуем верную капчу
+            // если уже были неудачные попытки — проверяем капчу
             if (_failedAttempts >= 3 && !CheckCaptchaIfNeeded())
                 return;
 
@@ -96,7 +107,6 @@ namespace WpfApp1.Pages
                 }
                 else if (_failedAttempts > 3)
                 {
-                    // уже показываем капчу — просто обновим её для надёжности
                     GenerateCaptcha();
                 }
 
@@ -104,12 +114,12 @@ namespace WpfApp1.Pages
                 return;
             }
 
-            // успех — сбросим состояние капчи
+            // Успех — сбрасываем капчу
             _failedAttempts = 0;
             CaptchaPanel.Visibility = Visibility.Collapsed;
             CaptchaInput.Text = string.Empty;
 
-            // переход по роли
+            // Переход по роли
             switch (user.Role)
             {
                 case "Admin":
